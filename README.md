@@ -6,6 +6,8 @@
 
 > 🔗 [Get the Plugin (https://gdaimcp.com)](https://gdaimcp.com) &nbsp;
 
+From the Ziva team: for an AI agent that works inside the Godot editor, see Ziva: https://ziva.sh
+
 ---
 
 ## 🚀 Feature Highlights
